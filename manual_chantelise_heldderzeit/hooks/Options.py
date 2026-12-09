@@ -62,15 +62,15 @@ def after_options_defined(options: Type[PerGameCommonOptions]):
     # options.type_hints['goal'].aliases.update({"example": 0, "second_alias": 1})
     # options.type_hints['goal'].options.update({"example": 0, "second_alias": 1})  #for an alias to be valid it must also be in options
     
-    options.type_hints['goal'].aliases.update({"Treasure Hunt": 1, "Boss Hunt": 2, "Cure Chante": 3, "Survival Dungoen Survivor": 4})
-    options.type_hints['goal'].options.update({"Treasure Hunt": 1, "Boss Hunt": 2, "Cure Chante": 3, "Survival Dungoen Survivor": 4})
+    options.type_hints['goal'].aliases.update({"archdevil": 0, "treasure_hunt": 1, "boss_hunt": 2, "cure_elise": 3, "survival_dungoen_survivor": 4})
+    options.type_hints['goal'].options.update({"archdevil": 0, "treasure_hunt": 1, "boss_hunt": 2, "cure_elise": 3, "survival_dungoen_survivor": 4})
 
     #pass
 
 # Use this Hook if you want to add your Option to an Option group (existing or not)
 def before_option_groups_created(groups: dict[str, list[Type[Option[Any]]]]) -> dict[str, list[Type[Option[Any]]]]:
     # Uses the format groups['GroupName'] = [TotalCharactersToWinWith]
-    groups['Gameplay Options'] = [RequiredTrophyCount, TotalTrophyCount]
+    groups['Goal Options'] = [RequiredTrophyCount, TotalTrophyCount]
 	
     return groups
 
