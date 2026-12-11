@@ -678,21 +678,33 @@
     {
         "name": "Tough Logic - Enabled",
         "requires": "{YamlEnabled(tough_logic)}",
+        "category": [
+            "#Options"
+        ],
         "visible": true
     },
     {
         "name": "Spellsanity - Simple",
-        "requires": "|Spellsanity T3-T4|",
+        "requires": "{YamlCompare(spellsanity == 1)}",
+        "category": [
+            "#Options"
+        ],
         "visible": true
     },
     {
         "name": "Spellsanity - Including Tier 2",
-        "requires": "|Spellsanity T2-T4|",
+        "requires": "{YamlCompare(spellsanity == 2)}",
+        "category": [
+            "#Options"
+        ],
         "visible": true
     },
     {
         "name": "Locked Chests - Enabled",
         "requires": "{YamlEnabled(chest_locks)}",
+        "category": [
+            "#Options"
+        ],
         "visible": true
     }
 ]
