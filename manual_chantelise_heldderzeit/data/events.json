@@ -396,7 +396,7 @@
     },
     {
         "name": "IR Bonus Stage",
-        "requires": "|Ignan Ruins Access| AND ({YamlDisabled(stagesanity)} OR ({YamlEnabled(stagesanity)} AND (|Progressive Ignan Ruins Stage:7| OR |The Mountain Path|)))"
+        "requires": "|Ignan Ruins Access| AND ({YamlDisabled(stagesanity)} OR ({YamlEnabled(stagesanity)} AND (|Progressive Ignan Ruins Stage:7| OR |Colliseum|)))"
     },
     {
         "name": "Every Main Ignan Stage",
