@@ -3334,7 +3334,7 @@
       "category": [
         "Treesanity"
       ],
-      "requires": "|IR 1 Stage|",
+      "requires": "|AR 1 Stage|",
       "id": 1223,
       "sort-key": "row-12-3-1-1"
     },
@@ -3344,7 +3344,7 @@
       "category": [
         "Treesanity"
       ],
-      "requires": "|IR 1 Stage|",
+      "requires": "|AR 1 Stage|",
       "id": 1224,
       "sort-key": "row-12-3-1-2"
     },
@@ -3354,7 +3354,7 @@
       "category": [
         "Treesanity"
       ],
-      "requires": "|IR 1 Stage|",
+      "requires": "|AR 1 Stage|",
       "id": 1225,
       "sort-key": "row-12-3-1-4"
     },
@@ -3374,7 +3374,7 @@
       "category": [
         "Treesanity"
       ],
-      "requires": "|IR 2 Stage|",
+      "requires": "|AR 2 Stage|",
       "id": 1227,
       "sort-key": "row-12-3-2-2"
     },

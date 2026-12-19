@@ -611,6 +611,26 @@
         "requires": "({YamlEnabled(tough_logic)} AND |Has Mid Magic Defense|) OR ({YamlDisabled(tough_logic)} AND ({YamlEnabled(progressive_equipment)} AND |Progressive Charm:5|) OR {YamlDisabled(progressive_equipment)} AND (|Miracle Charm| OR |Omnicharm|))"
     },
     {
+       "name": "Can Cast Fire Ball",
+       "_requires": "({YamlCompare(spellsanity < 3)}) OR (|Progressive Spell Upgrade:1| AND |Spellsanity T1-T4| AND |Fire Ball|)",
+       "requires": ""
+    },
+    {
+       "name": "Can Cast Aqua Splash",
+       "_requires": "({YamlCompare(spellsanity < 3)}) OR (|Progressive Spell Upgrade:1| AND |Spellsanity T1-T4| AND |Aqua Splash|)",
+       "requires": ""
+    },
+    {
+       "name": "Can Cast Thunder Ball",
+       "_requires": "({YamlCompare(spellsanity < 3)}) OR (|Progressive Spell Upgrade:1| AND |Spellsanity T1-T4| AND |Thunder Ball|)",
+       "requires": ""
+    },
+    {
+       "name": "Can Cast Hammerball",
+       "_requires": "({YamlCompare(spellsanity < 3)}) OR (|Progressive Spell Upgrade:1| AND |Spellsanity T1-T4| AND |Hammerball|)",
+       "requires": ""
+    },
+    {
        "name": "Can Cast Clusterbomb",
        "requires": "({YamlCompare(spellsanity <= 1)}) OR (|Progressive Spell Upgrade:1| AND |Spellsanity T2-T4| AND |Clusterbomb|)"
     },
@@ -657,6 +677,10 @@
     {
        "name": "Can Summon Golem",
        "requires": "(|Progressive Spell Upgrade:2| AND |No Spellsanity|) OR (((|Progressive Spell Upgrade:2| AND |Spellsanity T3-T4|) OR (|Progressive Spell Upgrade:3| AND |Spellsanity T2-T4|)) AND |Golem|)"
+    },
+    {
+        "name": "Can Defeat Skeleton",
+        "requires": "|Any Tier 1 Spell| OR |Any Tier 2 Spell| OR |Any Tier 3 Spell| OR |Any Tier 4 Spell|"
     },
     {
         "name": "Chest Unlock",
