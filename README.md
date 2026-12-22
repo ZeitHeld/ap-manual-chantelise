@@ -63,6 +63,7 @@ It's old and tough but still Charming and fun.
 - Better Equip Logic
 - Shuffle Tier 1 Spells???
 - Pop Tracker?
+- Improve Material/Sell Unlock Logic
 
 # Rules & Restrictions
 - You start out in Town with 2 Equipment Slots and Tier I and Tier II Spells (Unless Tier II Spells are shuffled as well)

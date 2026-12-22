@@ -179,7 +179,7 @@
       "category": [
         "Hidden Treasure"
       ],
-      "requires": "|Chest Unlock| AND (|TR 5 Stage|) AND |Can Defeat Skeleton|",
+      "requires": "|Chest Unlock| AND (|TR 5 Stage| AND |Can Defeat Skeleton|)",
       "id": 114,
       "sort-key": "row-1-1-4"
     },
@@ -479,7 +479,7 @@
       "category": [
         "Hidden Treasure"
       ],
-      "requires": "|Chest Unlock| AND (|SP Bonus Stage| AND |Can Fish|)",
+      "requires": "|Chest Unlock| AND (|SP Bonus Stage| AND Can Catch Coelacanth)",
       "id": 156,
       "sort-key": "row-1-5-6"
     },
@@ -1844,7 +1844,7 @@
         "Stagesanity",
         "Dungeon Clear"
       ],
-      "requires": "|SP Bonus Stage|",
+      "requires": "|SP Bonus Stage| AND |Has High Attack| AND |Has High Magic Defense|",
       "id": 657,
       "sort-key": "row-6-5-7"
     },
@@ -1877,18 +1877,18 @@
         "Stagesanity",
         "Dungeon Clear"
       ],
-      "requires": "|FF 3 Stage|",
+      "requires": "|FF 3 Stage| AND |Can Defeat Skeleton|",
       "id": 663,
       "sort-key": "row-6-6-3"
     },
     {
-      "name": "Rat Hole - Clear",
+      "name": "Defeat Reginald Drisby - Reward",
       "region": "Familiar Forest",
       "category": [
         "Stagesanity",
         "Dungeon Clear"
       ],
-      "requires": "|FF Boss Stage|",
+      "requires": "|FF Boss Stage| AND (({YamlDisabled(tough_logic)} AND |Water Crystal| AND |Fire Crystal| AND |Air Crystal| AND |Earth Crystal| AND |Has High Attack|) OR |Any Tier 2 Spell| OR |Any Tier 3 Spell|) AND |Has High Magic Defense| AND |Has High Defense| AND |Has High Magic Attack|",
       "id": 664,
       "sort-key": "row-6-6-4"
     },
