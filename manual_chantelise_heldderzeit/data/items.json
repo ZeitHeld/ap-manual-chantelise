@@ -1069,6 +1069,7 @@
 				"Equipment",
 				"Crystal"
 			],
+			"progression": true,
 			"useful": true
 		},
 		{
@@ -1080,6 +1081,7 @@
 				"Aira Item",
 				"Merchant Item"
 			],
+			"progression": true,
 			"useful": true
 		},
 		{
@@ -1089,6 +1091,7 @@
 				"Equipment",
 				"Crystal"
 			],
+			"progression": true,
 			"useful": true
 		},
 		{
@@ -1110,6 +1113,7 @@
 				"Aira Item",
 				"Merchant Item"
 			],
+			"progression": true,
 			"useful": true
 		},
 		{

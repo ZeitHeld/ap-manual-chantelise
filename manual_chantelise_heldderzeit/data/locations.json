@@ -179,7 +179,7 @@
       "category": [
         "Hidden Treasure"
       ],
-      "requires": "|Chest Unlock| AND (|TR 5 Stage|)",
+      "requires": "|Chest Unlock| AND (|TR 5 Stage|) AND |Can Defeat Skeleton|",
       "id": 114,
       "sort-key": "row-1-1-4"
     },
@@ -399,7 +399,7 @@
       "category": [
         "Hidden Treasure"
       ],
-      "requires": "|Chest Unlock| AND (|ZR Boss Stage|)",
+      "requires": "|Chest Unlock| AND (|ZR Boss Stage| AND |Has High Magic Defense| AND |Has High Attack|)",
       "id": 145,
       "sort-key": "row-1-4-5"
     },
@@ -1558,7 +1558,7 @@
         "Stagesanity",
         "Dungeon Clear"
       ],
-      "requires": "|TR 4 Stage|",
+      "requires": "|TR 4 Stage| AND |Can Defeat Skeleton|",
       "id": 614,
       "sort-key": "row-6-1-4"
     },
@@ -1569,7 +1569,7 @@
         "Stagesanity",
         "Dungeon Clear"
       ],
-      "requires": "|TR 5 Stage|",
+      "requires": "|TR 5 Stage| AND |Can Defeat Skeleton|",
       "id": 615,
       "sort-key": "row-6-1-5"
     },
@@ -1690,7 +1690,7 @@
         "Stagesanity",
         "Dungeon Clear"
       ],
-      "requires": "|AR 4 Stage|",
+      "requires": "|AR 4 Stage| AND |Can Defeat Skeleton|",
       "id": 634,
       "sort-key": "row-6-3-4"
     },
@@ -1767,7 +1767,7 @@
         "Stagesanity",
         "Dungeon Clear"
       ],
-      "requires": "|ZR 5 Stage|",
+      "requires": "|ZR 5 Stage| AND |Can Defeat Skeleton|",
       "id": 645,
       "sort-key": "row-6-4-5"
     },
@@ -1778,7 +1778,7 @@
         "Stagesanity",
         "Dungeon Clear"
       ],
-      "requires": "|ZR Bonus Stage|",
+      "requires": "|ZR Bonus Stage| AND |Has Mid Magic Defense| AND (|Has Mid Attack| OR |Has Mid Magic Attack|)",
       "id": 647,
       "sort-key": "row-6-4-7"
     },

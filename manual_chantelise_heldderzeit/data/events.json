@@ -680,7 +680,7 @@
     },
     {
         "name": "Can Defeat Skeleton",
-        "requires": "|Any Tier 1 Spell| OR |Any Tier 2 Spell| OR |Any Tier 3 Spell| OR |Any Tier 4 Spell|"
+        "requires": "|Any Tier 1 Spell| OR |Any Tier 2 Spell| OR |Any Tier 3 Spell| OR |Any Tier 4 Spell| OR |Fire Crystal| OR |Water Crystal| OR |Air Crystal| OR |Earth Crystal|"
     },
     {
         "name": "Chest Unlock",
