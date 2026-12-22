@@ -272,6 +272,22 @@
             "default": false,
             "group": "Randomization Options"
         },
+        "fairy_shuffle": {
+            "display_name": "Shuffle Fairy",
+            "description": [
+                "Shuffles Chante the fairy into the item pool, which is required to cast any magic at all.",
+                "If the goal is set to \"Cure Chante with Rainbow Petals\", then Elma will be the fairy, that needs to be retrieved. (Purely cosmetic.)"
+            ],
+            "type": "Toggle",
+            "visibility": [
+                "simple_ui",
+                "complex_ui",
+                "template",
+                "spoiler"
+            ],
+            "default": false,
+            "group": "Randomization Options"
+        },
         "spellsanity": {
             "display_name": "Spellsanity",
             "description": [

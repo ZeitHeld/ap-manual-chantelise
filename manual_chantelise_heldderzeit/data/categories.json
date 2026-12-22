@@ -116,6 +116,9 @@
     "Wind Spell": {
         "hidden": true
     },
+    "Tier 1 Spell": {
+        "hidden": true
+    },
     "Tier 2 Spell": {
         "hidden": true
     },
@@ -215,6 +218,9 @@
         "hidden": true
     },
     "Standalone Equipment": {
+        "yaml_option": [
+            "!progressive_equipment"
+        ],
         "hidden": true
     },
     "Goal Item": {
@@ -224,6 +230,18 @@
         "yaml_option": [
             "chest_locks"
         ],
+        "hidden": true
+    },
+    "Fairy": {
+        "yaml_option": [
+            "fairy_shuffle"
+        ],
+        "hidden": false
+    },
+    "Default Fairy": {
+        "hidden": true
+    },
+    "Alternative Fairy": {
         "hidden": true
     }
 }

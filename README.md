@@ -14,10 +14,10 @@ It's old and tough but still Charming and fun.
 
 ## Implemented Features
 - Variety of Goals
-  - Defeat the Forgotten Archdevil: Reach the End of the Sealed Palace in Story Mode and beat the game!
-  - Boss Hunt: Defeat every Main Dungeon (Terran, Ignan, Aquan, Zephyran, Sealed Palace) Boss to beat the game!
-  - Treasure Hunt: Open up every single Hidden Treasure across every Dungeon to win!
-  - Cure Chante: Collect enough Rainbow Rose Petals that are scattered across the multiworld to make an alternative Cure for Chante's Curse!
+  - **Defeat the Forgotten Archdevil**: Reach the End of the Sealed Palace in Story Mode and beat the game!
+  - **Boss Hunt**: Defeat every Main Dungeon (Terran, Ignan, Aquan, Zephyran, Sealed Palace) Boss to beat the game!
+  - **Treasure Hunt**: Open up every single Hidden Treasure across every Dungeon to win!
+  - **Cure Chante**: Collect enough Rainbow Rose Petals that are scattered across the multiworld to make an alternative Cure for Chante's Curse! Luckily, Elma is willing to act as your replacement fairy.
   - Survival Dungeon Survivor: A tough challenge, where you reach the Top of the Survival Dungeon and beat everyting that comes into your way! Can you make it to Floor 60?
 - Regular Treasures
   - In the world are a few treasure chests placed that can be opened a single time.
@@ -33,15 +33,18 @@ It's old and tough but still Charming and fun.
 - Fish Trading
   - Trade in Caught Fish to the Fisherman for a randomized Reward!
 - Story Events and other Flags
-- Fishasnity
+- Fishsanity
   - Catch a fish for the first time for a randomized reward!
 - Stagesanity
   - Stages need to be unlocked and their unlocks to the next area (stage clear) give a check. Also includes Survival Dungeon Boss Floor Rewards
 - Barrelsanity (+ Other Breakables)
   - Break a barrel to unravel it's contents!
   - Option to include other breakables such as torches or lamp posts
-- Treesanity
+- Treesanity ***(WIP)***
   - Hit a tree to shake down the item it's been hiding
+- Grasssanity ***(HEAVY WIP)***
+ - ***(Barely started - Not recommended to use yet!)***
+ - Slash a bunch of grass and reveal the item it's been hiding
 - Spellsanity
   - The individual spells are now required to be found!
   - Tier 3 and 4 spells (that use the same type of gem) cannot be casted, unless you have enough Spell Upgrades and the spell itself!
@@ -49,11 +52,17 @@ It's old and tough but still Charming and fun.
 - Tough Logic (WIP)
   - A harder ruleset of logic requirements for locations. You might be required to make use of the Darkness Crystal to heal, or weaker Equipment to defeat Bosses or Clear Dungeons.
 - Locked Chests
-  - ONLY USE THIS TOGETHER OTHER OPTIONS
+  - **ONLY USE THIS TOGETHER WITH OTHER OPTIONS**
   - Chests are locked and require a key to be found to be able to open them.
+- Fairy Shuffle
+ - Your fairy that is required to cast magic has dipped into the item pool! Find her again to be able to cast magic!
+ - By default, the fairy is "Chante", if using the goal option: "Cure Chante", then the fairy you need to find is "Elma"
 
 ## Upcoming/Planned Features
-- Grasssanity?
+- (Better) Fermin Logic
+- Better Equip Logic
+- Shuffle Tier 1 Spells???
+- Pop Tracker?
 
 # Rules & Restrictions
 - You start out in Town with 2 Equipment Slots and Tier I and Tier II Spells (Unless Tier II Spells are shuffled as well)

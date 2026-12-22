@@ -76,6 +76,7 @@ def before_create_items_all(item_config: dict[str, int|dict], world: World, mult
     goal = get_option_value(multiworld, player, "goal")
     required_petals = get_option_value(multiworld, player, "petals_required")
     total_petals = get_option_value(multiworld, player, "petals_total")
+    spellsanity = get_option_value(multiworld, player, "spellsanity")
     
     # for item in item_config:
     #     if progressive_equipment and "Standalone Equipment" in world.item_name_to_item[item.name].get("category", []):
@@ -84,6 +85,8 @@ def before_create_items_all(item_config: dict[str, int|dict], world: World, mult
     #item_config["itemNameA"] = 5 # name & amount
 
     if goal == GOAL_ID_CURE_ELISE:
+        item_config["Chante"] = 0
+
         if required_petals > total_petals:
             if required_petals > 45:
                 total_petals = 50
@@ -94,10 +97,15 @@ def before_create_items_all(item_config: dict[str, int|dict], world: World, mult
             ### logging.info("<Chantelise-Manual> (before_create_items_all) Adding *" + str(total_petals) + "* Petals to pool.")
 
             item_config[TROPHY_NAME] = total_petals
-           
         else:
             ### logging.info("<Chantelise-Manual> (before_create_items_all) No Petals needed.")
             pass
+    else:
+        item_config["Elma"] = 0
+
+    ### Tier 2-4 Spells - Add in 1 Extra Upgrade to make it beatable
+    if (spellsanity == 2):
+        item_config["Progressive Spell Upgrade"] = 3
 
     return item_config
 
@@ -118,6 +126,7 @@ def before_create_items_filler(item_pool: list, world: World, multiworld: MultiW
     shop_shuffle_survival = get_option_value(multiworld, player, "shop_shuffle") >= 3
     trade_shuffle = get_option_value(multiworld, player, "fish_trade")
     progressive_equipment = get_option_value(multiworld, player, "progressive_equipment")
+    spellsanity = get_option_value(multiworld, player, "spellsanity")
     
     aira_list: list[str] = []
     merchant_list: list[str] = []

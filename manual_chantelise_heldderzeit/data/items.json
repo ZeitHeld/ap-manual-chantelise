@@ -1069,16 +1069,17 @@
 			"useful": true
 		},
 		{
-			"count": 2,
+			"classification_count": {
+				"progression + useful": 1,
+				"useful": 1
+			},
 			"name": "Water Crystal",
 			"category": [
 				"Equipment",
 				"Crystal",
 				"Aira Item",
 				"Merchant Item"
-			],
-			"progression": true,
-			"useful": true
+			]
 		},
 		{
 			"count": 1,
@@ -1268,7 +1269,7 @@
 		{
 			"classification_count": {
 				"progression + useful": 1,
-				"useful + filler": 2
+				"useful": 2
 			},
 			"name": "Soul Pendant",
 			"category": [
@@ -1285,7 +1286,7 @@
 			"name": "Antivenom",
 			"category": [
 				"Equipment",
-				"Other",
+				"Misc",
 				"Aira Item",
 				"Merchant Item"
 			]
@@ -1295,19 +1296,19 @@
 			"name": "Backscratcher",
 			"category": [
 				"Equipment",
-				"Other"
+				"Misc"
 			],
 			"useful": true
 		},
 		{
 			"classification_count": {
-				"progression  + useful": 1,
+				"progression + useful": 1,
 				"useful": 1
 			},
 			"name": "Cat Statue",
 			"category": [
 				"Equipment",
-				"Other",
+				"Misc",
 				"Aira Item"
 			]
 		},
@@ -1991,6 +1992,28 @@
 				"Stagesanity",
 				"Separate Stage",
 				"Survival Dungeon Stage"
+			],
+			"progression": true
+		},
+
+		
+		{
+			"count": 1,
+			"name": "Chante",
+			"category": [
+				"Fairy",
+				"Ability",
+				"Default Fairy"
+			],
+			"progression": true
+		},
+		{
+			"count": 1,
+			"name": "Elma",
+			"category": [
+				"Fairy",
+				"Ability",
+				"Alternative Fairy"
 			],
 			"progression": true
 		},
