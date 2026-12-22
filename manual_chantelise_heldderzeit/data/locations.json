@@ -1833,7 +1833,7 @@
         "Stagesanity",
         "Dungeon Clear"
       ],
-      "requires": "|SP 5 Stage|",
+      "requires": "|SP 5 Stage| AND |Any Tier 4 Spell|",
       "id": 655,
       "sort-key": "row-6-5-5"
     },
@@ -3427,6 +3427,56 @@
       "requires": "|ZR 3 Stage|",
       "id": 1232,
       "sort-key": "row-12-4-3-5"
+    },
+    {
+      "name": "Floating Gardens - Pond Tree",
+      "region": "Zephyran Ruins",
+      "category": [
+        "Treesanity"
+      ],
+      "requires": "|ZR Bonus Stage|",
+      "id": 1233,
+      "sort-key": "row-12-4-7-1"
+    },
+    {
+      "name": "Floating Gardens - Boulder Tree",
+      "region": "Zephyran Ruins",
+      "category": [
+        "Treesanity"
+      ],
+      "requires": "|ZR Bonus Stage|",
+      "id": 1234,
+      "sort-key": "row-12-4-7-2"
+    },
+    {
+      "name": "Floating Gardens - Southern Edge Tree",
+      "region": "Zephyran Ruins",
+      "category": [
+        "Treesanity"
+      ],
+      "requires": "|ZR Bonus Stage|",
+      "id": 1235,
+      "sort-key": "row-12-4-7-3"
+    },
+    {
+      "name": "Floating Gardens - Southern Pillar Tree",
+      "region": "Zephyran Ruins",
+      "category": [
+        "Treesanity"
+      ],
+      "requires": "|ZR Bonus Stage|",
+      "id": 1236,
+      "sort-key": "row-12-4-7-4"
+    },
+    {
+      "name": "Floating Gardens - Northern Pillar Tree",
+      "region": "Zephyran Ruins",
+      "category": [
+        "Treesanity"
+      ],
+      "requires": "|ZR Bonus Stage|",
+      "id": 1237,
+      "sort-key": "row-12-4-7-5"
     },
     {
       "name": "Resting Place - Entrance Tree",
