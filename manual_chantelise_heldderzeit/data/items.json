@@ -277,7 +277,6 @@
 				"Fire Spell"
 			],
 			"progression": true,
-			"useful": true,
 			"id": 41
 		},
 		{
@@ -290,7 +289,6 @@
 				"Water Spell"
 			],
 			"progression": true,
-			"useful": true,
 			"id": 42
 		},
 		{
@@ -303,7 +301,6 @@
 				"Air Spell"
 			],
 			"progression": true,
-			"useful": true,
 			"id": 43
 		},
 		{
@@ -316,7 +313,6 @@
 				"Earth Spell"
 			],
 			"progression": true,
-			"useful": true,
 			"id": 44
 		},
 		{
