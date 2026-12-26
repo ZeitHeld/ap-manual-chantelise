@@ -596,7 +596,7 @@
     },
     {
         "name": "Has Mid Magic Attack",
-        "requires": "|Got Fairy| AND {YamlEnabled(tough_logic)} OR ({YamlDisabled(tough_logic)} AND |Has High Magic Attack| OR (({YamlEnabled(progressive_equipment)} AND |Progressive Staff:3|) OR {YamlDisabled(progressive_equipment)} AND (|Pretty Wand| OR |Cane Staff|)))"
+        "requires": "|Got Fairy| AND {YamlEnabled(tough_logic)} OR ({YamlDisabled(tough_logic)} AND |Has High Magic Attack| OR (({YamlEnabled(progressive_equipment)} AND |Progressive Staff:3|) OR {YamlDisabled(progressive_equipment)} AND (|Pretty Wand| OR |Cane's Staff|)))"
     },
     {
         "name": "Has High Magic Attack",
