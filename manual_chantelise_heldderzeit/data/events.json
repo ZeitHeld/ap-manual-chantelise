@@ -567,6 +567,10 @@
         "requires": "|Any Tier 2 Spell| OR |Any Tier 3 Spell| OR |Any Tier 4 Spell| OR |Has Mid Attack|"
     },
     {
+        "name": "Any Tier 1 Spell",
+        "requires": "|Can Cast Fire Ball| OR |Can Cast Aqua Splash| OR |Can Cast Thunder Ball|"
+    },
+    {
         "name": "Any Tier 2 Spell",
         "requires": "|Can Cast Clusterbomb| OR |Can Cast Icicle Edge| OR |Can Cast Blitz|"
     },
