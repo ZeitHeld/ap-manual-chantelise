@@ -3888,10 +3888,7 @@
     {
       "name": "Reach the End of the Survival Dungeon",
       "region": "Map",
-      "category": [
-        "Goal",
-        "Survival Dungeon Location"
-      ],
+      "category": ["Goal"],
       "requires": "|Full Dungeon + Forest Access| AND |Every Survival Dungeon Boss Floor| AND |Has High Attack| AND |Has High Magic Attack| AND |Has High Defense| AND |Has High Magic Defense|",
       "victory": true,
       "id": 9030,
