@@ -592,7 +592,7 @@
     },
     {
         "name": "Has Mid Defense",
-        "requires": "{YamlEnabled(tough_logic) AND |Can Cast Super Armor|} OR ({YamlDisabled(tough_logic)} AND |Has High Defense| OR (({YamlEnabled(progressive_equipment)} AND |Progressive Shield:3|) OR {YamlDisabled(progressive_equipment)} AND (|Big Shield| OR |Knight's Shield|)))"
+        "requires": "{YamlEnabled(tough_logic)} AND |Can Cast Super Armor| OR ({YamlDisabled(tough_logic)} AND |Has High Defense| OR (({YamlEnabled(progressive_equipment)} AND |Progressive Shield:3|) OR {YamlDisabled(progressive_equipment)} AND (|Big Shield| OR |Knight's Shield|)))"
     },
     {
         "name": "Has High Defense",

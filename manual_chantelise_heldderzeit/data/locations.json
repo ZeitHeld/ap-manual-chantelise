@@ -479,7 +479,7 @@
       "category": [
         "Hidden Treasure"
       ],
-      "requires": "|Chest Unlock| AND (|SP Bonus Stage| AND Can Catch Coelacanth)",
+      "requires": "|Chest Unlock| AND (|SP Bonus Stage| AND |Can Catch Coelacanth|)",
       "id": 156,
       "sort-key": "row-1-5-6"
     },
