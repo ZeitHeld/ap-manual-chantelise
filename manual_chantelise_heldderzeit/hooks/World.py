@@ -77,6 +77,7 @@ def before_create_items_all(item_config: dict[str, int|dict], world: World, mult
     required_petals = get_option_value(multiworld, player, "petals_required")
     total_petals = get_option_value(multiworld, player, "petals_total")
     spellsanity = get_option_value(multiworld, player, "spellsanity")
+    toggle_forest = get_option_value(multiworld, player, "familiar_forest")
     
     # for item in item_config:
     #     if progressive_equipment and "Standalone Equipment" in world.item_name_to_item[item.name].get("category", []):
@@ -106,6 +107,9 @@ def before_create_items_all(item_config: dict[str, int|dict], world: World, mult
     ### Tier 2-4 Spells - Add in 1 Extra Upgrade to make it beatable
     if (spellsanity == 2):
         item_config["Progressive Spell Upgrade"] = 3
+
+    if (toggle_forest):
+        item_config["Progressive Familiar Forest"] = 1
 
     return item_config
 

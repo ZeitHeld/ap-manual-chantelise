@@ -556,7 +556,7 @@
     },
     {
         "name": "All Hidden Treasures Main Access",
-        "requires": "{CanReachLocation(Tutorial 3 - Hidden Treasure)} AND |Every Main Dungeon Full Access|"
+        "requires": "{CanReachLocation(Tutorial 3 - Hidden Treasure)} AND |Every Main Dungeon Full Access| AND |Chest Unlock|"
     },
     {
         "name": "All Hidden Treasures Full Access",

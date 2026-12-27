@@ -7,7 +7,7 @@
     },
     "Survival Dungeon Shop Shuffle": {
         "yaml_option": [
-            "toggle_dungeon"
+            "survival_dungeon"
         ],
         "hidden": true
     },
@@ -177,13 +177,31 @@
     },
     "Forest Stage": {
         "yaml_option": [
-            "toggle_forest"
+            "familiar_forest"
         ],
         "hidden": true
     },
     "Survival Dungeon Stage": {
         "yaml_option": [
-            "toggle_dungeon"
+            "survival_dungeon"
+        ],
+        "hidden": true
+    },
+    "Simple Forest": {
+        "yaml_option": [
+            "!familiar_forest"
+        ],
+        "hidden": true
+    },
+    "Deep Forest": {
+        "yaml_option": [
+            "familiar_forest"
+        ],
+        "hidden": true
+    },
+    "Survival Dungeon Location": {
+        "yaml_option": [
+            "survival_dungeon"
         ],
         "hidden": true
     },
