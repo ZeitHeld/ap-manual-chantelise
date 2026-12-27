@@ -35,7 +35,7 @@ class TotalTrophyCount(Range):
     display_name = "Total amount of Petals"
     range_start = 1
     range_end = 50
-    default = 15
+    default = 10
 
 # To add an option, use the before_options_defined hook below and something like this:
 #   options["total_characters_to_win_with"] = TotalCharactersToWinWith
@@ -62,8 +62,8 @@ def after_options_defined(options: Type[PerGameCommonOptions]):
     # options.type_hints['goal'].aliases.update({"example": 0, "second_alias": 1})
     # options.type_hints['goal'].options.update({"example": 0, "second_alias": 1})  #for an alias to be valid it must also be in options
     
-    options.type_hints['goal'].aliases.update({"archdevil": 0, "treasure_hunt": 1, "boss_hunt": 2, "cure_chante": 3, "survival_dungoen_survivor": 4})
-    options.type_hints['goal'].options.update({"archdevil": 0, "treasure_hunt": 1, "boss_hunt": 2, "cure_chante": 3, "survival_dungoen_survivor": 4})
+    options.type_hints['goal'].aliases.update({"archdevil": 0, "treasure_hunt": 1, "boss_hunt": 2, "cure_chante": 3, "survival_dungeon_survivor": 4})
+    options.type_hints['goal'].options.update({"archdevil": 0, "treasure_hunt": 1, "boss_hunt": 2, "cure_chante": 3, "survival_dungeon_survivor": 4})
 
     #pass
 

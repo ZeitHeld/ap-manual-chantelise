@@ -108,7 +108,7 @@ def before_create_items_all(item_config: dict[str, int|dict], world: World, mult
     if (spellsanity == 2):
         item_config["Progressive Spell Upgrade"] = 3
 
-    if (toggle_forest):
+    if (not toggle_forest):
         item_config["Progressive Familiar Forest"] = 1
 
     return item_config
