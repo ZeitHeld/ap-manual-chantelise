@@ -1745,7 +1745,7 @@
         "Stagesanity",
         "Dungeon Clear"
       ],
-      "requires": "|AR 5 Stage|",
+      "requires": "|AR 5 Stage| AND |@Charm|",
       "id": 635,
       "sort-key": "row-6-3-5"
     },
@@ -1756,7 +1756,7 @@
         "Stagesanity",
         "Dungeon Clear"
       ],
-      "requires": "|AR Bonus Stage|",
+      "requires": "|AR Bonus Stage| AND |@Staff| AND ({YamlDisabled(tough_logic) AND |@Shield|)",
       "id": 637,
       "sort-key": "row-6-3-7"
     },
