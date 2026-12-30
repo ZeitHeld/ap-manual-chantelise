@@ -274,7 +274,7 @@
       "sort-key": "row-1-2-6"
     },
     {
-      "name": "Wetland - Hidden Treasure",
+      "name": "Wetlands - Hidden Treasure",
       "region": "Aquan Ruins",
       "category": [
         "Hidden Treasure"
@@ -1695,7 +1695,7 @@
       "sort-key": "row-6-2-7"
     },
     {
-      "name": "Wetland - Clear",
+      "name": "Wetlands - Clear",
       "region": "Aquan Ruins",
       "category": [
         "Stagesanity",
@@ -3384,7 +3384,7 @@
       "sort-key": "row-12-2-2-1"
     },
     {
-      "name": "Wetland - Entrance Water Tree",
+      "name": "Wetlands - Entrance Water Tree",
       "region": "Aquan Ruins",
       "category": [
         "Treesanity"
@@ -3394,7 +3394,7 @@
       "sort-key": "row-12-3-1-1"
     },
     {
-      "name": "Wetland - North-East Water Tree",
+      "name": "Wetlands - North-East Water Tree",
       "region": "Aquan Ruins",
       "category": [
         "Treesanity"
@@ -3404,7 +3404,7 @@
       "sort-key": "row-12-3-1-2"
     },
     {
-      "name": "Wetland - North-West Water Tree",
+      "name": "Wetlands - North-West Water Tree",
       "region": "Aquan Ruins",
       "category": [
         "Treesanity"
