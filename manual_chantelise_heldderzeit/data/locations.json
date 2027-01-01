@@ -2669,7 +2669,7 @@
       "sort-key": "row-10-2-8"
     },
     {
-      "name": "Cave (Terran Ruins) - South-West Barrel",
+      "name": "Cave (Terran Ruins) - Western South Barrel",
       "region": "Terran Ruins",
       "category": [
         "Barrelsanity"
@@ -2679,7 +2679,7 @@
       "sort-key": "row-10-2-9"
     },
     {
-      "name": "Cave (Terran Ruins) - North-West Barrel",
+      "name": "Cave (Terran Ruins) - Eastern South Barrel",
       "region": "Terran Ruins",
       "category": [
         "Barrelsanity"
@@ -2689,27 +2689,27 @@
       "sort-key": "row-10-2-10"
     },
     {
-      "name": "Deepest Caverns - North Entrance Barrel",
+      "name": "Cave (Terran Ruins) - Southern Tunnel Barrel",
       "region": "Terran Ruins",
       "category": [
         "Barrelsanity"
       ],
-      "requires": "|TR Boss Stage|",
+      "requires": "|TR 5 Stage|",
       "id": 1031,
       "sort-key": "row-10-2-11"
     },
     {
-      "name": "Deepest Caverns - West Entrance Barrel",
+      "name": "Cave (Terran Ruins) - Northern Tunnel Barrel",
       "region": "Terran Ruins",
       "category": [
         "Barrelsanity"
       ],
-      "requires": "|TR Boss Stage|",
+      "requires": "|TR 5 Stage|",
       "id": 1032,
       "sort-key": "row-10-2-12"
     },
     {
-      "name": "Deepest Caverns - South Entrance Barrel",
+      "name": "Deepest Caverns - North Entrance Barrel",
       "region": "Terran Ruins",
       "category": [
         "Barrelsanity"
@@ -2719,7 +2719,7 @@
       "sort-key": "row-10-2-13"
     },
     {
-      "name": "Deepest Caverns - East Entrance Barrel",
+      "name": "Deepest Caverns - West Entrance Barrel",
       "region": "Terran Ruins",
       "category": [
         "Barrelsanity"
@@ -2729,7 +2729,7 @@
       "sort-key": "row-10-2-14"
     },
     {
-      "name": "Deepest Caverns - Lonely Barrel",
+      "name": "Deepest Caverns - South Entrance Barrel",
       "region": "Terran Ruins",
       "category": [
         "Barrelsanity"
@@ -2739,27 +2739,27 @@
       "sort-key": "row-10-2-15"
     },
     {
-      "name": "Insect King's Lair - North Barrel",
+      "name": "Deepest Caverns - East Entrance Barrel",
       "region": "Terran Ruins",
       "category": [
         "Barrelsanity"
       ],
-      "requires": "|TR Bonus Stage|",
+      "requires": "|TR Boss Stage|",
       "id": 1036,
       "sort-key": "row-10-2-16"
     },
     {
-      "name": "Insect King's Lair - East Barrel",
+      "name": "Deepest Caverns - Lonely Barrel",
       "region": "Terran Ruins",
       "category": [
         "Barrelsanity"
       ],
-      "requires": "|TR Bonus Stage|",
+      "requires": "|TR Boss Stage|",
       "id": 1037,
       "sort-key": "row-10-2-17"
     },
     {
-      "name": "Insect King's Lair - South Barrel",
+      "name": "Insect King's Lair - North Barrel",
       "region": "Terran Ruins",
       "category": [
         "Barrelsanity"
@@ -2769,7 +2769,7 @@
       "sort-key": "row-10-2-18"
     },
     {
-      "name": "Insect King's Lair - West Barrel",
+      "name": "Insect King's Lair - East Barrel",
       "region": "Terran Ruins",
       "category": [
         "Barrelsanity"
@@ -2779,13 +2779,33 @@
       "sort-key": "row-10-2-19"
     },
     {
+      "name": "Insect King's Lair - South Barrel",
+      "region": "Terran Ruins",
+      "category": [
+        "Barrelsanity"
+      ],
+      "requires": "|TR Bonus Stage|",
+      "id": 1040,
+      "sort-key": "row-10-2-20"
+    },
+    {
+      "name": "Insect King's Lair - West Barrel",
+      "region": "Terran Ruins",
+      "category": [
+        "Barrelsanity"
+      ],
+      "requires": "|TR Bonus Stage|",
+      "id": 1041,
+      "sort-key": "row-10-2-21"
+    },
+    {
       "name": "Volcano Path - Hidden Treasure Barrel",
       "region": "Ignan Ruins",
       "category": [
         "Barrelsanity"
       ],
       "requires": "|IR 2 Stage|",
-      "id": 1041,
+      "id": 1051,
       "sort-key": "row-10-3-1"
     },
     {
@@ -2795,7 +2815,7 @@
         "Barrelsanity"
       ],
       "requires": "|IR 3 Stage|",
-      "id": 1042,
+      "id": 1052,
       "sort-key": "row-10-3-2"
     },
     {
@@ -2805,7 +2825,7 @@
         "Barrelsanity"
       ],
       "requires": "|IR 3 Stage|",
-      "id": 1043,
+      "id": 1053,
       "sort-key": "row-10-3-3"
     },
     {
@@ -2815,7 +2835,7 @@
         "Barrelsanity"
       ],
       "requires": "|IR 3 Stage|",
-      "id": 1044,
+      "id": 1054,
       "sort-key": "row-10-3-4"
     },
     {
@@ -2825,7 +2845,7 @@
         "Barrelsanity"
       ],
       "requires": "|IR 3 Stage|",
-      "id": 1045,
+      "id": 1055,
       "sort-key": "row-10-3-5"
     },
     {
@@ -2835,7 +2855,7 @@
         "Barrelsanity"
       ],
       "requires": "|SP 2 Stage|",
-      "id": 1046,
+      "id": 1071,
       "sort-key": "row-10-5-1"
     },
     {
@@ -2846,8 +2866,8 @@
         "Deep Forest"
       ],
       "requires": "|Full Familiar Forest Access| AND |FF 1 Stage|",
-      "id": 1050,
-      "sort-key": "row-10-5-1"
+      "id": 1081,
+      "sort-key": "row-10-6-1"
     },
 
     
